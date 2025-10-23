@@ -335,7 +335,7 @@ Consider the function `removeLastPurely`. It is a **pure function**.
 
 ```javascript
 const removeLastPurely = (arr) => {
-  const arr = [...arr];
+  const arrCopy = [...arr];
   arrCopy.pop();
   return arrCopy;
 }
@@ -416,6 +416,7 @@ petJudger('dog', 'frida'); // Prints "I love dogs! frida is so cute!"
 petJudger('panda', 'joe'); // Prints "What an...interesting pet."
 petJudger('panda'); // Prints "Missing information. Please provide a valid pet."
 ```
+
 
 ### From Scratch 2: loopFromOneUpToAnother
 Write a function `loopFromOneUpToAnother(firstNum, secondNum)` that takes 2 arguments: a number `firstNum` and a number `secondNum`. print out each number, with the first arg being inclusive, and the second arg being exclusive. Use the tests to determine what to do if the numbers are equal or the second is smaller.
