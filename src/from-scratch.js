@@ -8,7 +8,7 @@
   - Use descriptive variable names
   - Have no linting errors
 */
-
+// 
 // ============================================
 // Question 1: petJudger
 // ============================================
@@ -30,8 +30,8 @@ const petJudger = (petBreed, petName) => {
   } else {
     console.log("What an...interesting pet.");
   }
-};
 
+};
 
 
 
@@ -39,9 +39,9 @@ const petJudger = (petBreed, petName) => {
 // Question 2: loopFromOneUpToAnother
 // ============================================
 
-function loopFromOneUpToAnother(firstNum, secondNum) {
+  const loopFromOneUpToAnother = (firstNum, secondNum) {
   // If numbers are equal or the second is smaller, do nothing
-  if (firstNum >= secondNum) {
+  if (firstNum >= secondNum) 
     return;
   }
 
@@ -49,7 +49,7 @@ function loopFromOneUpToAnother(firstNum, secondNum) {
   for (let i = firstNum; i < secondNum; i++) {
     console.log(i);
   }
-}
+
 
 
 // ============================================
@@ -63,7 +63,9 @@ const shoutEveryLetterForLoop = (str) => {
   }
 
   for (let i = 0; i < str.length; i++) {
-};    console.log(str[i].toUpperCase());
+   console.log(str[i].toUpperCase());
+  }
+};
 
 // ============================================
 // Question 4: letterCaseCounts
@@ -109,9 +111,9 @@ const getNamesOfGreedyGnomes = (gnomes) => {
     .map(gnome => gnome.name);
 
   return greedyGnomes;
-}
-
 };
+
+
 
 // ============================================
 // Exports
